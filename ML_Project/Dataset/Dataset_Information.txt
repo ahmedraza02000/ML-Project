@@ -1,0 +1,9 @@
+Dataset: Rain in Australia (weatherAUS.csv)
+Source: Kaggle, "Rain in Australia" (link in ../Links.txt). Data originate from the Australian Bureau of Meteorology.
+Size: about 145,000 daily observations, 23 columns (22 input columns + target RainTomorrow) -- verify the exact numbers printed by the notebook.
+Target: RainTomorrow (Yes/No)
+Features: Date, Location, MinTemp, MaxTemp, Rainfall, Evaporation, Sunshine, WindGustDir, WindGustSpeed,
+          WindDir9am, WindDir3pm, WindSpeed9am, WindSpeed3pm, Humidity9am, Humidity3pm, Pressure9am,
+          Pressure3pm, Cloud9am, Cloud3pm, Temp9am, Temp3pm, RainToday
+Note: the CSV is not included in this ZIP. Download it from Kaggle and place it in this folder before running the notebook.
+Check the dataset page for its license before submission.

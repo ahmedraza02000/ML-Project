@@ -1,0 +1,5 @@
+1. Dataset source: https://www.kaggle.com/datasets/jsphyg/weather-dataset-rattle-package  (Rain in Australia, weatherAUS.csv)
+   
+
+2. Google Drive presentation/video link: https://drive.google.com/file/d/1GdUHLIkG9WxQqyn0Wx27CP-OczgtdrFR/view?usp=sharing
+
